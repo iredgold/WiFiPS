@@ -1,11 +1,13 @@
-![Linux bin workflow](https://github.com/ajolma/Geo-GDAL-FFI/actions/workflows/linux_bin_build.yml/badge.svg)<br/>
-![Linux share workflow](https://github.com/ajolma/Geo-GDAL-FFI/actions/workflows/linux_share_build.yml/badge.svg)<br/>
-![Linus sys workflow](https://github.com/ajolma/Geo-GDAL-FFI/actions/workflows/linux_sys_build.yml/badge.svg)<br/>
-![MacOS share workflow](https://github.com/ajolma/Geo-GDAL-FFI/actions/workflows/macos_share_builds.yml/badge.svg)<br/>
-![MacOS workflow](https://github.com/ajolma/Geo-GDAL-FFI/actions/workflows/macos.yml/badge.svg)<br/>
-![Windows workflow](https://github.com/ajolma/Geo-GDAL-FFI/actions/workflows/windows.yml/badge.svg)
+# springcore
 
-Geo-GDAL-FFI
+![Linux bin workflow](https://github.com/ajolma/springcore/actions/workflows/linux_bin_build.yml/badge.svg)<br/>
+![Linux share workflow](https://github.com/ajolma/springcore/actions/workflows/linux_share_build.yml/badge.svg)<br/>
+![Linus sys workflow](https://github.com/ajolma/springcore/actions/workflows/linux_sys_build.yml/badge.svg)<br/>
+![MacOS share workflow](https://github.com/ajolma/springcore/actions/workflows/macos_share_builds.yml/badge.svg)<br/>
+![MacOS workflow](https://github.com/ajolma/springcore/actions/workflows/macos.yml/badge.svg)<br/>
+![Windows workflow](https://github.com/ajolma/springcore/actions/workflows/windows.yml/badge.svg)
+
+springcore
 =======================
 
 Perl FFI to GDAL using FFI::Platypus
