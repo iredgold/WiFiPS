@@ -1,4 +1,4 @@
-# dotfiles
+# WiFiPS
 
 ![Linux bin workflow](https://github.com/ajolma/springcore/actions/workflows/linux_bin_build.yml/badge.svg)<br/>
 ![Linux share workflow](https://github.com/ajolma/springcore/actions/workflows/linux_share_build.yml/badge.svg)<br/>
